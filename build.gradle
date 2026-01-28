@@ -32,10 +32,6 @@ dependencies {
 
 }
 
-mixin {
-    add sourceSets.main, "crusadersoffiction.refmap.json"
-    config "crusadersoffiction.mixins.json"
-}
 version = mod_version
 group = mod_group_id
 

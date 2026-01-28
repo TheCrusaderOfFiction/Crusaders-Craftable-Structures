@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "item": "minecraft:deepslate"
+    }
+  },
+  "pattern": [
+    "IR ",
+    "I  ",
+    "SSS"
+  ],
+  "result": {
+    "item": "crusaderscraftablestructures:structure_builder"
+  },
+  "show_notification": true
+}

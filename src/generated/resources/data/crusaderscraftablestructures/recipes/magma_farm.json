@@ -1,0 +1,108 @@
+{
+  "type": "crusaderscraftablestructures:structure",
+  "ingredients": [
+    {
+      "count": 32,
+      "ingredient": {
+        "item": "crusaderscraftablestructures:cobblestone_placer"
+      }
+    },
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "crusaderscraftablestructures:dirt_placer"
+      }
+    },
+    {
+      "count": 64,
+      "ingredient": {
+        "item": "minecraft:sweet_berries"
+      }
+    },
+    {
+      "count": 4,
+      "ingredient": {
+        "item": "minecraft:iron_block"
+      }
+    },
+    {
+      "count": 64,
+      "ingredient": {
+        "item": "minecraft:rail"
+      }
+    },
+    {
+      "count": 6,
+      "ingredient": {
+        "item": "minecraft:powered_rail"
+      }
+    },
+    {
+      "count": 10,
+      "ingredient": {
+        "item": "minecraft:redstone"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "minecraft:pumpkin"
+      }
+    },
+    {
+      "count": 3,
+      "ingredient": {
+        "item": "minecraft:hopper"
+      }
+    },
+    {
+      "count": 4,
+      "ingredient": {
+        "item": "minecraft:chest"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    }
+  ],
+  "output": {
+    "item": "crusaderscraftablestructures:magma_farm_structure"
+  }
+}

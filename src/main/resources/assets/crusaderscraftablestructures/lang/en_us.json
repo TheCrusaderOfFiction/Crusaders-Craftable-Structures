@@ -1,0 +1,18 @@
+{
+  "block.crusaderscraftablestructures.block_compressor": "Block Compressor",
+  "block.crusaderscraftablestructures.structure_builder": "Structure Builder",
+
+  "item.crusaderscraftablestructures.cobblestone_placer": "Compressed Cobblestone",
+  "item.crusaderscraftablestructures.magma_block_placer": "Compressed Magma Block",
+  "item.crusaderscraftablestructures.bed_placer": "Compressed Bed",
+  "item.crusaderscraftablestructures.dirt_placer": "Compressed Dirt Block",
+  "item.crusaderscraftablestructures.stone_placer": "Compressed Stone Block",
+  "item.crusaderscraftablestructures.oak_leaves_placer": "Compressed Leaves",
+  "item.crusaderscraftablestructures.mob_farm_structure": "Mob Farm",
+  "item.crusaderscraftablestructures.iron_farm_structure": "Iron Farm",
+  "item.crusaderscraftablestructures.sugarcane_farm_structure": "Sugarcane Farm",
+  "item.crusaderscraftablestructures.magma_farm_structure": "Magma Farm",
+
+  "creativetab.craftable_structures": "Craftable Structures"
+
+}

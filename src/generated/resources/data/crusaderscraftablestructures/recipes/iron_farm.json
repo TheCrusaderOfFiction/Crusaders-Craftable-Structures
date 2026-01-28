@@ -1,0 +1,108 @@
+{
+  "type": "crusaderscraftablestructures:structure",
+  "ingredients": [
+    {
+      "count": 16,
+      "ingredient": {
+        "item": "crusaderscraftablestructures:stone_placer"
+      }
+    },
+    {
+      "count": 3,
+      "ingredient": {
+        "item": "crusaderscraftablestructures:dirt_placer"
+      }
+    },
+    {
+      "count": 3,
+      "ingredient": {
+        "item": "crusaderscraftablestructures:bed_placer"
+      }
+    },
+    {
+      "count": 9,
+      "ingredient": {
+        "tag": "minecraft:signs"
+      }
+    },
+    {
+      "count": 8,
+      "ingredient": {
+        "tag": "minecraft:fence_gates"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "minecraft:iron_shovel"
+      }
+    },
+    {
+      "count": 9,
+      "ingredient": {
+        "item": "minecraft:hopper"
+      }
+    },
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "minecraft:chest"
+      }
+    },
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "minecraft:water_bucket"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {
+        "item": "minecraft:lava_bucket"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    }
+  ],
+  "output": {
+    "item": "crusaderscraftablestructures:iron_farm_structure"
+  }
+}

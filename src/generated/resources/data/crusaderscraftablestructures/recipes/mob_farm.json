@@ -1,0 +1,100 @@
+{
+  "type": "crusaderscraftablestructures:structure",
+  "ingredients": [
+    {
+      "count": 19,
+      "ingredient": {
+        "item": "crusaderscraftablestructures:cobblestone_placer"
+      }
+    },
+    {
+      "count": 64,
+      "ingredient": {
+        "tag": "minecraft:trapdoors"
+      }
+    },
+    {
+      "count": 36,
+      "ingredient": {
+        "tag": "minecraft:trapdoors"
+      }
+    },
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "minecraft:chest"
+      }
+    },
+    {
+      "count": 5,
+      "ingredient": {
+        "item": "minecraft:hopper"
+      }
+    },
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "minecraft:water_bucket"
+      }
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    },
+    {
+      "count": 1,
+      "ingredient": {}
+    }
+  ],
+  "output": {
+    "item": "crusaderscraftablestructures:mob_farm_structure"
+  }
+}

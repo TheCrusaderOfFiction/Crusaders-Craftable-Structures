@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_structure_builder": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "crusaderscraftablestructures:structure_builder"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "crusaderscraftablestructures:magma_farm"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_structure_builder",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "crusaderscraftablestructures:magma_farm"
+    ]
+  },
+  "sends_telemetry_event": true
+}

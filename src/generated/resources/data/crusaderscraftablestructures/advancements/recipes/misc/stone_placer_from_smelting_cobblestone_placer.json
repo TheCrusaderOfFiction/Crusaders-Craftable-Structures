@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_cobblestone_placer": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "crusaderscraftablestructures:cobblestone_placer"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "crusaderscraftablestructures:stone_placer_from_smelting_cobblestone_placer"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_cobblestone_placer",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "crusaderscraftablestructures:stone_placer_from_smelting_cobblestone_placer"
+    ]
+  },
+  "sends_telemetry_event": false
+}
