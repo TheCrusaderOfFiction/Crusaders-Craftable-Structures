@@ -63,7 +63,7 @@ public class IronfarmCompressedPlacerTopItem extends Item {
         StructureTemplateManager structureManager = level.getStructureManager();
 
         ResourceLocation structureId =
-                new ResourceLocation("crusadersoffiction", "ironfarm_exclude");
+                new ResourceLocation("crusaderscraftablestructures", "ironfarm_exclude");
 
         Optional<StructureTemplate> template = structureManager.get(structureId);
         if (template.isEmpty()) return false;
@@ -87,7 +87,7 @@ public class IronfarmCompressedPlacerTopItem extends Item {
         StructureTemplateManager structureManager = level.getStructureManager();
 
         ResourceLocation structureId =
-                new ResourceLocation("crusadersoffiction", "ironfarm_exclude");
+                new ResourceLocation("crusaderscraftablestructures", "ironfarm_exclude");
 
         Optional<StructureTemplate> templateOpt = structureManager.get(structureId);
         if (templateOpt.isEmpty()) return;

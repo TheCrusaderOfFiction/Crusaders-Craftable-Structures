@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "minecraft:piston"
+    },
+    "S": {
+      "item": "minecraft:deepslate"
+    }
+  },
+  "pattern": [
+    "SPS",
+    "S S",
+    "SSS"
+  ],
+  "result": {
+    "item": "crusaderscraftablestructures:block_compressor"
+  },
+  "show_notification": true
+}

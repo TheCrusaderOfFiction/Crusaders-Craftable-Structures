@@ -1,0 +1,14 @@
+{
+  "type": "crusaderscraftablestructures:compressor",
+  "ingredients": [
+    {
+      "count": 64,
+      "ingredient": {
+        "item": "minecraft:stone"
+      }
+    }
+  ],
+  "output": {
+    "item": "crusaderscraftablestructures:stone_placer"
+  }
+}

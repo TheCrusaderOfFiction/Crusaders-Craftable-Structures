@@ -62,7 +62,7 @@ public class NatstoneCompressedPlacerItem extends Item {
         StructureTemplateManager structureManager = level.getStructureManager();
 
         ResourceLocation structureId =
-                new ResourceLocation("crusadersoffiction", "compressed_64natstone");
+                new ResourceLocation("crusaderscraftablestructures", "compressed_64natstone");
 
         Optional<StructureTemplate> template = structureManager.get(structureId);
         if (template.isEmpty()) return false;
@@ -86,7 +86,7 @@ public class NatstoneCompressedPlacerItem extends Item {
         StructureTemplateManager structureManager = level.getStructureManager();
 
         ResourceLocation structureId =
-                new ResourceLocation("crusadersoffiction", "compressed_64natstone");
+                new ResourceLocation("crusaderscraftablestructures", "compressed_64natstone");
 
         Optional<StructureTemplate> template = structureManager.get(structureId);
         if (template.isEmpty()) return;

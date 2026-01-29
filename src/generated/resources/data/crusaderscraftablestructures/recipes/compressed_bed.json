@@ -1,0 +1,14 @@
+{
+  "type": "crusaderscraftablestructures:compressor",
+  "ingredients": [
+    {
+      "count": 4,
+      "ingredient": {
+        "tag": "minecraft:beds"
+      }
+    }
+  ],
+  "output": {
+    "item": "crusaderscraftablestructures:bed_placer"
+  }
+}

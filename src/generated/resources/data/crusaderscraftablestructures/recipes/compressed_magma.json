@@ -1,0 +1,14 @@
+{
+  "type": "crusaderscraftablestructures:compressor",
+  "ingredients": [
+    {
+      "count": 64,
+      "ingredient": {
+        "item": "minecraft:magma_block"
+      }
+    }
+  ],
+  "output": {
+    "item": "crusaderscraftablestructures:magma_block_placer"
+  }
+}

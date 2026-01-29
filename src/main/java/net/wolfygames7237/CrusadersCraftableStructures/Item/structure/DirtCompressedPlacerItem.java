@@ -62,7 +62,7 @@ public class DirtCompressedPlacerItem extends Item {
         StructureTemplateManager structureManager = level.getStructureManager();
 
         ResourceLocation structureId =
-                new ResourceLocation("crusadersoffiction", "compressed_64dirt");
+                new ResourceLocation("crusaderscraftablestructures", "compressed_64dirt");
 
         Optional<StructureTemplate> template = structureManager.get(structureId);
         if (template.isEmpty()) return false;
@@ -86,7 +86,7 @@ public class DirtCompressedPlacerItem extends Item {
         StructureTemplateManager structureManager = level.getStructureManager();
 
         ResourceLocation structureId =
-                new ResourceLocation("crusadersoffiction", "compressed_64dirt");
+                new ResourceLocation("crusaderscraftablestructures", "compressed_64dirt");
 
         Optional<StructureTemplate> template = structureManager.get(structureId);
         if (template.isEmpty()) return;

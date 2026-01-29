@@ -76,7 +76,7 @@ public class CompressedGhostTopRenderer {
 
         // Build JSON structure path
         ResourceLocation jsonStructure = new ResourceLocation(
-                "crusadersoffiction",
+                "crusaderscraftablestructures",
                 "structures/compressed_top" + prefix + ".json"
         );
 

@@ -62,7 +62,7 @@ public class MagmaCompressedPlacerItem extends Item {
         StructureTemplateManager structureManager = level.getStructureManager();
 
         ResourceLocation structureId =
-                new ResourceLocation("crusadersoffiction", "compressed_64magma");
+                new ResourceLocation("crusaderscraftablestructures", "compressed_64magma");
 
         Optional<StructureTemplate> template = structureManager.get(structureId);
         if (template.isEmpty()) return false;
@@ -86,7 +86,7 @@ public class MagmaCompressedPlacerItem extends Item {
         StructureTemplateManager structureManager = level.getStructureManager();
 
         ResourceLocation structureId =
-                new ResourceLocation("crusadersoffiction", "compressed_64magma");
+                new ResourceLocation("crusaderscraftablestructures", "compressed_64magma");
 
         Optional<StructureTemplate> template = structureManager.get(structureId);
         if (template.isEmpty()) return;

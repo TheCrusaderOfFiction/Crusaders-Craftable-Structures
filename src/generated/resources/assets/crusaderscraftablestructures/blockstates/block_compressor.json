@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "crusaderscraftablestructures:block/block_compressor",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "crusaderscraftablestructures:block/block_compressor"
+    },
+    "facing=south": {
+      "model": "crusaderscraftablestructures:block/block_compressor",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "crusaderscraftablestructures:block/block_compressor",
+      "y": 270
+    }
+  }
+}

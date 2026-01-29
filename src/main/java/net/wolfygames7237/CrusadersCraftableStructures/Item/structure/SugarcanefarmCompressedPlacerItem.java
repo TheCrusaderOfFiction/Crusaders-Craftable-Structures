@@ -70,7 +70,7 @@ public class SugarcanefarmCompressedPlacerItem extends Item
     private boolean canPlaceStructure(ServerLevel level, BlockPos origin) {
         StructureTemplateManager structureManager = level.getStructureManager();
         ResourceLocation structureId =
-                new ResourceLocation("crusadersoffiction", "compressed_64sugarcanefarm");
+                new ResourceLocation("crusaderscraftablestructures", "compressed_64sugarcanefarm");
 
         Optional<StructureTemplate> templateOpt = structureManager.get(structureId);
         if (templateOpt.isEmpty()) return false;
@@ -92,7 +92,7 @@ public class SugarcanefarmCompressedPlacerItem extends Item
     private void placeStructure(ServerLevel level, BlockPos origin, Player player) {
         StructureTemplateManager structureManager = level.getStructureManager();
         ResourceLocation structureId =
-                new ResourceLocation("crusadersoffiction", "compressed_64sugarcanefarm");
+                new ResourceLocation("crusaderscraftablestructures", "compressed_64sugarcanefarm");
 
         Optional<StructureTemplate> templateOpt = structureManager.get(structureId);
         if (templateOpt.isEmpty()) return;

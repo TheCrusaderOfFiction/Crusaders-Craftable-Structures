@@ -62,7 +62,7 @@ public class BedCompressedPlacerItem extends Item {
         StructureTemplateManager structureManager = level.getStructureManager();
 
         ResourceLocation structureId =
-                new ResourceLocation("crusadersoffiction", "compressed_64bed");
+                new ResourceLocation("crusaderscraftablestructures", "compressed_64bed");
 
         Optional<StructureTemplate> template = structureManager.get(structureId);
         if (template.isEmpty()) return false;
@@ -86,7 +86,7 @@ public class BedCompressedPlacerItem extends Item {
         StructureTemplateManager structureManager = level.getStructureManager();
 
         ResourceLocation structureId =
-                new ResourceLocation("crusadersoffiction", "compressed_64bed");
+                new ResourceLocation("crusaderscraftablestructures", "compressed_64bed");
 
         Optional<StructureTemplate> template = structureManager.get(structureId);
         if (template.isEmpty()) return;

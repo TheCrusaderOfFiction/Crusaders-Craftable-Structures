@@ -64,7 +64,7 @@ public class CompressedGhostCenteredRenderer {
         String prefix = className.substring(0, className.indexOf("Compressed")).toLowerCase();
 
         ResourceLocation jsonStructure = new ResourceLocation(
-                "crusadersoffiction",
+                "crusaderscraftablestructures",
                 "structures/compressed_64" + prefix + ".json"
         );
 
